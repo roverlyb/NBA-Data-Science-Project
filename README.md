@@ -1,5 +1,6 @@
 This project is designed to focus on the effectiveness & impact of game score to see how likely it is to win the NBA MVP award.
-I finished this project in January 2026.
+I finished this project in January 2026 using Python (the IDE (Integrated Development Environment) used was Jupyter Notebook). 
+I have a PowerPoint as well that explains the overall project (my hypothesis, statistical analysis, and findings).
 
 If you watched the sport long enough, there are a lot of patterns to keep track of. If you don’t watch enough, you’ll make bad judgments and use data incorrectly.
 The game evolves and players/coaches are optimizing the game with analytics.
