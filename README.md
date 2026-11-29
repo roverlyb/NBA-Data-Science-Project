@@ -15,4 +15,5 @@ Kaggle Dataset - https://www.kaggle.com/datasets/ratin21/nba-player-stats-and-sa
 NBA MVP & ABA Most Valuable Player Award Winners - https://www.basketball-reference.com/awards/mvp.html
 
 I finished this project in January 2026 using Python (the IDE (Integrated Development Environment) used was Jupyter Notebook). 
-I have a PowerPoint as well that explains the overall project (my hypothesis, statistical analysis, and findings).
+I have a PowerPoint as well that explains the overall project (my hypothesis, statistical analysis, and findings). This project
+was done for the data science BrainStation course.
