@@ -16,4 +16,6 @@ NBA MVP & ABA Most Valuable Player Award Winners - https://www.basketball-refere
 
 I finished this project in January 2026 using Python (the IDE (Integrated Development Environment) used was Jupyter Notebook). 
 I have a PowerPoint as well that explains the overall project (my hypothesis, statistical analysis, and findings). This project
-was done for the data science BrainStation course.
+was done for the data science BrainStation course. Here's the link below of the course:
+
+https://brainstation.io/course/online/data-science
